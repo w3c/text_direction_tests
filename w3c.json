@@ -1,5 +1,5 @@
 {
     "group":     32113
-,   "contacts":  "rishida"
-,   "repo-type":  "homepage"
+,   "contacts":  ["xfq", "rishida"]
+,   "repo-type":  "tests"
 }
